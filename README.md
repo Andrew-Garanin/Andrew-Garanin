@@ -1,7 +1,7 @@
 
-<h1 align="center">Hi, I'm Andrey Garanin</h1>
-
-<h3 align="center">Middle Python Backend Developer</h3>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Andrey Garanin — Python Backend Developer" />
+</p>
 
 <p align="center">
   Backend Engineering • System Design • Distributed Systems
